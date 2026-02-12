@@ -1,4 +1,4 @@
-const ws = new WebSocket("ws://" + location.host);
+const ws = new WebSocket("ws://" + "127.0.0.1:3333");
 ws.onopen = () => console.log("WS đã hoạt động");
 ws.onerror = (e) => console.log("WS Lỗi Nguyên Nhân Do - Message: ", e);
 
@@ -61,7 +61,7 @@ ws.onmessage = (event) => {
   if (data.isConnected) {
     statusEl[y].innerHTML = `
     SSH hiện đã được kết nối thành công!
-    <img src="http://localhost:5500/acm.awingconnect.vn-2/images/tick.png" alt="tick" width="15" height="15"/>
+    <img src="http://sshmon.rezaxones.com/storage/tick.png" alt="tick" width="15" height="15"/>
     `;
     statusEl[y].classList.remove("offline");
     statusEl[y].classList.add("online");
